@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Hamburguesas - Índice</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: linear-gradient(135deg, #f5a623 0%, #d35400 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .contenedor { 
+            max-width: 1000px; 
+            margin: 0 auto; 
+            background: white; 
+            border-radius: 15px; 
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        h1 { color: #d35400; text-align: center; margin-bottom: 10px; }
+        .subtitulo { text-align: center; color: #666; margin-bottom: 40px; }
+        .seccion { margin-bottom: 30px; }
+        .seccion-titulo { 
+            color: #f5a623; 
+            font-size: 20px; 
+            font-weight: 700; 
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f5a623;
+        }
+        .lista-archivos { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 15px;
+        }
+        .archivo { 
+            background: #f9f9f9; 
+            padding: 15px; 
+            border-radius: 8px; 
+            border-left: 4px solid #f5a623;
+        }
+        .archivo-nombre { 
+            font-weight: 600; 
+            color: #333; 
+            margin-bottom: 5px;
+            font-family: monospace;
+        }
+        .archivo-desc { 
+            font-size: 13px; 
+            color: #666; 
+        }
+        .enlace-rapido {
+            display: inline-block;
+            background: linear-gradient(135deg, #f5a623 0%, #d35400 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .enlace-rapido:hover { 
+            transform: translateY(-2px); 
+            box-shadow: 0 6px 15px rgba(213,52,0,0.3);
+        }
+        .estado { 
+            display: inline-block; 
+            background: #27ae60; 
+            color: white; 
+            padding: 4px 8px; 
+            border-radius: 4px; 
+            font-size: 11px;
+            font-weight: 600;
+        }
+        .tabla { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 15px;
+        }
+        .tabla th { 
+            background: linear-gradient(135deg, #f5a623 0%, #d35400 100%);
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+        .tabla td { 
+            padding: 12px; 
+            border-bottom: 1px solid #eee;
+        }
+        .tabla tr:hover { background: #f5f5f5; }
+        .info-box {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        .footer { 
+            text-align: center; 
+            margin-top: 40px; 
+            padding-top: 20px; 
+            border-top: 2px solid #f0f0f0;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <h1>🍔 Sistema Completo de Hamburguesas</h1>
+        <p class="subtitulo">Tienda Online con Registro, Login y Compra</p>
+
+        <div class="info-box">
+            <strong>⚡ Comienza aquí:</strong>
+            <div style="margin-top: 10px;">
+                <a href="index.html" class="enlace-rapido">📝 Registro</a>
+                <a href="login.php" class="enlace-rapido">🔑 Login</a>
+            </div>
+        </div>
+
+        <!-- Páginas Principales -->
+        <div class="seccion">
+            <div class="seccion-titulo">🌐 Páginas Principales</div>
+            <table class="tabla">
+                <thead>
+                    <tr>
+                        <th>Archivo</th>
+                        <th>Descripción</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>index.html</code></td>
+                        <td>Página de Registro de Usuarios</td>
+                        <td><span class="estado">✓ Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>login.php</code></td>
+                        <td>Página de Inicio de Sesión</td>
+                        <td><span class="estado">✓ Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>menu.php</code></td>
+                        <td>Catálogo de Hamburguesas</td>
+                        <td><span class="estado">✓ Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>carrito.php</code></td>
+                        <td>Carrito de Compras</td>
+                        <td><span class="estado">✓ Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>checkout.php</code></td>
+                        <td>Confirmación de Pedido</td>
+                        <td><span class="estado">✓ Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>pedido_confirmado.php</code></td>
+                        <td>Pedido Realizado</td>
+                        <td><span class="estado">✓ Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>perfil.php</code></td>
+                        <td>Panel de Usuario</td>
+                        <td><span class="estado">✓ Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>logout.php</code></td>
+                        <td>Cerrar Sesión</td>
+                        <td><span class="estado">✓ Activo</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Archivos de Sistema -->
+        <div class="seccion">
+            <div class="seccion-titulo">🔧 Archivos de Sistema</div>
+            <div class="lista-archivos">
+                <div class="archivo">
+                    <div class="archivo-nombre">registrar.php</div>
+                    <div class="archivo-desc">Procesa el registro de nuevos usuarios</div>
+                </div>
+                <div class="archivo">
+                    <div class="archivo-nombre">agregar_carrito.php</div>
+                    <div class="archivo-desc">Agrega productos al carrito</div>
+                </div>
+                <div class="archivo">
+                    <div class="archivo-nombre">header.php</div>
+                    <div class="archivo-desc">Navegación compartida en todas las páginas</div>
+                </div>
+                <div class="archivo">
+                    <div class="archivo-nombre">conexion.php</div>
+                    <div class="archivo-desc">Conexión a la base de datos MySQL</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Estilos y Lógica -->
+        <div class="seccion">
+            <div class="seccion-titulo">🎨 Estilos y Lógica</div>
+            <div class="lista-archivos">
+                <div class="archivo">
+                    <div class="archivo-nombre">estilo.css</div>
+                    <div class="archivo-desc">Diseño CSS responsivo para todas las páginas</div>
+                </div>
+                <div class="archivo">
+                    <div class="archivo-nombre">validacion.js</div>
+                    <div class="archivo-desc">Validación en tiempo real del formulario</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Base de Datos -->
+        <div class="seccion">
+            <div class="seccion-titulo">📊 Base de Datos</div>
+            <div class="archivo">
+                <div class="archivo-nombre">base_datos.sql</div>
+                <div class="archivo-desc">Script SQL con todas las tablas y datos iniciales</div>
+            </div>
+        </div>
+
+        <!-- Documentación -->
+        <div class="seccion">
+            <div class="seccion-titulo">📖 Documentación</div>
+            <table class="tabla">
+                <thead>
+                    <tr>
+                        <th>Archivo</th>
+                        <th>Contenido</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>INICIO_RAPIDO.md</code></td>
+                        <td>Guía rápida para empezar en 3 pasos</td>
+                    </tr>
+                    <tr>
+                        <td><code>README_COMPLETO.md</code></td>
+                        <td>Documentación completa y detallada del proyecto</td>
+                    </tr>
+                    <tr>
+                        <td><code>PROYECTO_COMPLETADO.md</code></td>
+                        <td>Resumen de todo lo implementado</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Herramientas -->
+        <div class="seccion">
+            <div class="seccion-titulo">🛠️ Herramientas de Diagnóstico</div>
+            <div class="archivo">
+                <div class="archivo-nombre">(ninguna)</div>
+                <div class="archivo-desc">No hay herramientas de diagnóstico públicas</div>
+            </div>
+        </div>
+
+        <!-- Estadísticas -->
+        <div class="seccion">
+            <div class="seccion-titulo">📈 Estadísticas del Proyecto</div>
+            <table class="tabla">
+                <thead>
+                    <tr>
+                        <th>Métrica</th>
+                        <th>Valor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Total de Archivos</td><td>18</td></tr>
+                    <tr><td>Páginas PHP</td><td>8</td></tr>
+                    <tr><td>Archivos HTML</td><td>1</td></tr>
+                    <tr><td>Archivos CSS</td><td>1</td></tr>
+                    <tr><td>Archivos JavaScript</td><td>1</td></tr>
+                    <tr><td>Líneas de Código</td><td>3000+</td></tr>
+                    <tr><td>Tablas de BD</td><td>4</td></tr>
+                    <tr><td>Hamburguesas Predefinidas</td><td>8</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Características -->
+        <div class="seccion">
+            <div class="seccion-titulo">✨ Características Implementadas</div>
+            <ul style="list-style: none; margin-top: 15px;">
+                <li style="padding: 8px;">✅ Registro e inicio de sesión seguros</li>
+                <li style="padding: 8px;">✅ Catálogo de 8 hamburguesas con precios</li>
+                <li style="padding: 8px;">✅ Carrito de compras funcional</li>
+                <li style="padding: 8px;">✅ Checkout con múltiples métodos de pago</li>
+                <li style="padding: 8px;">✅ Perfil de usuario con historial de pedidos</li>
+                <li style="padding: 8px;">✅ Diseño completamente responsivo</li>
+                <li style="padding: 8px;">✅ Encriptación de contraseñas (Bcrypt)</li>
+                <li style="padding: 8px;">✅ Validación completa de datos</li>
+                <li style="padding: 8px;">✅ Sistema de sesiones seguras</li>
+                <li style="padding: 8px;">✅ Protección contra SQL Injection</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>🍔 Sistema de Venta de Hamburguesas - Completamente Funcional</p>
+            <p style="margin-top: 10px; font-size: 12px;">Última actualización: Diciembre 2025</p>
+        </div>
+    </div>
+</body>
+</html>

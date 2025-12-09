@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Hamburguesas Deliciosas</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+        <div class="contenedor-registro">
+            <div class="encabezado">
+                <h1>🍔 Hamburguesas Deliciosas</h1>
+                <p>Crea tu cuenta y disfruta nuestras mejores hamburguesas</p>
+            </div>
+
+            <form id="formularioRegistro" action="registrar.php" method="POST" class="formulario-registro">
+                
+                <div class="grupo-campo">
+                    <label for="nombre">
+                        <span class="icono">👤</span> Nombre Completo
+                    </label>
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        name="nombre" 
+                        placeholder="Ej: Juan Pérez"
+                        required
+                        minlength="3"
+                    >
+                    <span class="error-mensaje" id="error-nombre"></span>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="correo">
+                        <span class="icono">📧</span> Correo Electrónico
+                    </label>
+                    <input 
+                        type="email" 
+                        id="correo" 
+                        name="correo" 
+                        placeholder="Ej: juan@ejemplo.com"
+                        required
+                    >
+                    <span class="error-mensaje" id="error-correo"></span>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="telefono">
+                        <span class="icono">📱</span> Teléfono
+                    </label>
+                    <input 
+                        type="tel" 
+                        id="telefono" 
+                        name="telefono" 
+                        placeholder="Ej: +34 123 456 789"
+                        required
+                    >
+                    <span class="error-mensaje" id="error-telefono"></span>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="contrasena">
+                        <span class="icono">🔐</span> Contraseña
+                    </label>
+                    <input 
+                        type="password" 
+                        id="contrasena" 
+                        name="contrasena" 
+                        placeholder="Mínimo 8 caracteres"
+                        required
+                        minlength="8"
+                    >
+                    <span class="error-mensaje" id="error-contrasena"></span>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="confirmar-contrasena">
+                        <span class="icono">🔐</span> Confirmar Contraseña
+                    </label>
+                    <input 
+                        type="password" 
+                        id="confirmar-contrasena" 
+                        name="confirmar_contrasena" 
+                        placeholder="Repite tu contraseña"
+                        required
+                    >
+                    <span class="error-mensaje" id="error-confirmar"></span>
+                </div>
+
+                <button type="submit" class="boton-registro">Registrarse</button>
+            </form>
+
+            <div class="pie-registro">
+                <p>¿Ya tienes cuenta? <a href="login.php">Inicia sesión aquí</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="validacion.js"></script>
+</body>
+</html>
